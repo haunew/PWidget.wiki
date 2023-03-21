@@ -3,7 +3,7 @@ This privacy agreement is provided by **PWidget** and applies to tool applicatio
 
 If someone decides to use our mobile application or its services, this page is used to inform our users about our policies by collecting, using and disclosing personal information.
 
-### 1.What information do we collect?
+## 1.What information do we collect?
 
 Usage informationInformation about device use and interaction, including software, services, and other software; for example: when and how to use software, services, and other software; the applications you own and how often you use them;
 
@@ -15,7 +15,7 @@ We collect and use non-personal information to better understand user behavior, 
 
 Our mobile application may contain links to other websites. If you click on a third-party link, you will be directed to that site. Please note that these external sites are not operated by us. Therefore, we strongly recommend that you read the privacy policies of these websites. We have no control over the content, privacy policy or behavior of any third-party website or service, nor do we assume any responsibility.
 
-### 2.The permissions we use
+## 2.The permissions we use
 
 When using the application, we use the following permissions. All these permissions are to improve the application. Please read why these permissions are needed in this application.
 
@@ -23,6 +23,6 @@ Non-Storage permission:-This is used to store and delete files created using Pho
 
 Photos/Media/Files:-To save the edited photo, read photoss from the device.
 
-### 3.Accept this policy
+## 3.Accept this policy
 
 You acknowledge that you have read this policy and agree to all its terms and conditions. By using our mobile application or its services, you agree to be bound by this policy. If you do not agree to abide by the terms of this policy, you have no right to use or access our mobile applications or services.
