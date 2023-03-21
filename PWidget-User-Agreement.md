@@ -6,9 +6,9 @@ This agreement stipulates the rights and obligations between PWidget and users r
 
 ## 2. User Declaration and Warranty
 
-### 2.1 The user promises that he is a civil subject with full capacity for civil conduct, and has the ability to conclude transactions and fulfill his obligations.
+2.1 The user promises that he is a civil subject with full capacity for civil conduct, and has the ability to conclude transactions and fulfill his obligations.
 
-### 2.2 Users are obliged to provide their real information when registering, and to ensure the validity and security of content such as mobile phone number, name, location, etc., and to ensure that PWidget staff can get in touch with the user through the above contact information. At the same time, the user is also obliged to update the relevant registration information in a timely manner when the relevant information is actually changed.
+2.2 Users are obliged to provide their real information when registering, and to ensure the validity and security of content such as mobile phone number, name, location, etc., and to ensure that PWidget staff can get in touch with the user through the above contact information. At the same time, the user is also obliged to update the relevant registration information in a timely manner when the relevant information is actually changed.
 
 2.3 User agree that your use of and conduct on the Services, shall be lawful and will not:
 
